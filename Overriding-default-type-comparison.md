@@ -21,7 +21,7 @@ public class Person
         return comparer.Equals(this, x as Person);
     }
     
-    public override GetHashCode()
+    public override int GetHashCode()
     {
         return comparer.GetHashCode(this);
     }
